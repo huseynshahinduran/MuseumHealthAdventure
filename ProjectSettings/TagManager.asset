@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - HiddenItem
+  - Info
+  - Stone
+  - Wood
+  - Grass
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Wall
+    uniqueID: 2784138169
+    locked: 0
+  - name: Items
+    uniqueID: 3637382751
+    locked: 0
+  - name: HiddenItem
+    uniqueID: 356843777
+    locked: 0
+  - name: Info
+    uniqueID: 2060590085
+    locked: 0
+  - name: Policeman
+    uniqueID: 2784586467
+    locked: 0
+  - name: Player
+    uniqueID: 3175017971
+    locked: 0
+  - name: ShadowObj
+    uniqueID: 4051021161
+    locked: 0
